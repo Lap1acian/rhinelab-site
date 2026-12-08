@@ -1141,6 +1141,8 @@ class MonacoEditor {
         this.updateEditorLayout();
     };
     loadMonaco = () => {
+        if (!document.querySelector('.monaco-editor-code'))
+            return;
         if (typeof window.hexo_monaco === 'undefined') {
             const loader = document.createElement('script');
             loader.src = 'https://cdn.jsdelivr.net/npm/monaco-editor@0.52.2/min/vs/loader.js';

@@ -1104,6 +1104,11 @@ nav li {
     transform: rotate(135deg);
   }
 }
+@media (max-width: 768px) {
+  .navItemList a:hover > .navItemTitle {
+    color: var(--theme-highlight);
+  }
+}
 @media (min-width: 1024px) {
   .navSecond {
     left: 0;
@@ -1465,6 +1470,12 @@ nav li {
   border-top: 2px solid var(--theme-highlight);
   margin: 7px 7px 2px 2px;
   transform: rotate(45deg);
+}
+.active > .navBlock > .navItemTitle:not(:only-child)::before {
+  display: inline-block;
+  position: static;
+  width: 6px;
+  height: 6px;
 }
 #canvas-dust {
   z-index: -65536;
