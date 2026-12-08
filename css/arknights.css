@@ -2994,6 +2994,15 @@ table .code {
 #post-content table {
   width: 100%;
 }
+#post-content .item-img img {
+  display: block;
+  max-width: min(100%, 720px);
+  max-height: 60vh;
+  width: auto;
+  height: auto;
+  margin: 0 auto;
+  cursor: zoom-in;
+}
 #post-content .footnote-ref:before {
   content: '';
   display: inline-block;
