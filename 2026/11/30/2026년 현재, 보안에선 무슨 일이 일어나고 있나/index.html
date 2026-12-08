@@ -1,0 +1,145 @@
+<!DOCTYPE html><html lang="en-us" theme-mode="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>2026 년 하반기, 보안에서 무슨 일이 일어나고 있나요? | RHINE-LAB-KR</title><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="preload" as="font" crossorigin="anonymous" href="/font/Bender.ttf"><link rel="preload" as="font" crossorigin="anonymous" href="/font/BenderLight.woff2"><link rel="preload" as="font" crossorigin="anonymous" href="/font/JetBrainsMono-Regular.woff2"><link rel="stylesheet" href="/css/arknights.css"><style>@font-face {
+  font-family: Bender;
+  src: local('Bender'), url("/font/Bender.ttf"), url("/font/Bender.otf");
+}
+@font-face {
+  font-family: BenderLight;
+  src: local('BenderLight'), url("/font/BenderLight.woff2") format('woff2');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: local('JetBrains Mono'), url('/font/JetBrainsMono-Regular.woff2') format('woff2');
+}
+</style><meta name="page-config" content="{&quot;code_fold&quot;:null}"><script class="pjax-js">var config = {"root":"/","search":{"preload":false,"activeHolder":"Enter here","blurHolder":"Search","noResult":"Data \"$0\" not found"},"code":{"codeInfo":"$0 - $1 lines","copy":"copy"}};
+var page_config = {
+  code_fold: null
+};
+function updatePageConfig() {
+  var newPageConfig = document.querySelector('meta[name="page-config"]');
+  if (newPageConfig) {
+    page_config = JSON.parse(newPageConfig.content);
+  }
+}
+document.addEventListener('pjax:complete', function() { updatePageConfig(); });
+updatePageConfig();</script><link rel="stylesheet" href="//unpkg.com/@waline/client@v2/dist/waline.css"><link type="text/css" rel="stylesheet" href="/lib/encrypt/hbe.style.css"><script src="//unpkg.com/mermaid@10.5.0/dist/mermaid.min.js"></script><script src="//cdnjs.cloudflare.com/ajax/libs/mathjax/2.6.1/MathJax.js"></script><script>MathJax.Hub.Config({
+ menuSettings: {
+   zoom: "None"
+ },
+ showMathMenu: false,
+ jax: ["input/TeX","output/CommonHTML"],
+ extensions: ["tex2jax.js"],
+ TeX: {
+   extensions: ["AMSmath.js","AMSsymbols.js"],
+   equationNumbers: {
+     autoNumber: "AMS"
+   }
+ },
+ tex2jax: {
+   inlineMath: [["\\(", "\\)"]],
+   displayMath: [["\\[", "\\]"]]
+ }
+});</script><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lightgallery.css"><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lg-zoom.css"><link type="text/css" rel="stylesheet" href="//unpkg.com/lightgallery@2.7.1/css/lg-thumbnail.css"><link type="text/css" rel="stylesheet" href="/lib/fontawesome/css/all.min.css"><script>if (window.localStorage.getItem('theme-mode') === 'light')
+ document.documentElement.setAttribute('theme-mode', 'light')
+if (window.localStorage.getItem('theme-mode') === 'dark')
+ document.documentElement.setAttribute('theme-mode', 'dark')</script><style>@font-face {
+ font-family: BenderLight;
+ src: local('Bender'), url("/font/BenderLight.woff2") format('woff2');
+}
+@font-face {
+ font-family: 'JetBrains Mono';
+ src: local('JetBrains Mono'), url('/font/JetBrainsMono-Regular.woff2') format('woff2');
+}</style><style>:root {
+ --dark-background: url('/img/D_BG.png');
+ --light-background: url('/img/L_BG.png');
+ --theme-encrypt-confirm: 'confirm'
+}</style><script defer src="/js/arknights.js"></script><script defer src="/js/search.js"></script><script defer src="https://events.vercount.one/js"></script><script defer type="module">import mermaid from '//unpkg.com/mermaid@10.5.0/dist/mermaid.esm.mjs';
+window.mermaid = mermaid;
+code.paintMermaid();
+</script><script async type="module">import { init } from '//unpkg.com/@waline/client@v2/dist/waline.mjs';
+window.waline = init;
+</script><script src="//cdnjs.cloudflare.com/ajax/libs/mathjax/2.6.1/MathJax.js"></script><script>MathJax.Hub.Config({
+  menuSettings: {
+    zoom: "None"
+  },
+  showMathMenu: false,
+  jax: ["input/TeX","output/CommonHTML"],
+  extensions: ["tex2jax.js"],
+  TeX: {
+    extensions: ["AMSmath.js","AMSsymbols.js"],
+    equationNumbers: {
+      autoNumber: "AMS"
+    }
+  },
+  tex2jax: {
+    inlineMath: [["\\(", "\\)"]],
+    displayMath: [["\\[", "\\]"]]
+  }
+});</script><!-- Google tag (gtag.js)--><script async="" src="https://www.googletagmanager.com/gtag/js?id=G-Z4EXFD5PT4"></script><script>window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-Z4EXFD5PT4');
+</script><script defer src="//unpkg.com/lightgallery@2.7.1/lightgallery.min.js"></script><script defer src="//unpkg.com/lightgallery@2.7.1/plugins/zoom/lg-zoom.min.js"></script><script defer src="//unpkg.com/lightgallery@2.7.1/plugins/thumbnail/lg-thumbnail.min.js"></script><script defer src="/lib/encrypt/hbe.js"></script><script class="pjax-js">reset= () => {if (document.querySelector('#waline')) {
+ const walineOptions = {
+   el: '#waline',
+   dark: ':root[theme-mode="dark"]',
+   serverURL: 'https://waline-lap1acians-projects.vercel.app',
+   path: window.location.pathname,
+ };
+  walineOptions.locale = {"placeholder":"期待您的评论~"};
+ 
+ waline(walineOptions);
+}MathJax.Hub.Queue(["Typeset", MathJax.Hub]);document.querySelector('.lg-container')?.remove()
+const postBg = document.querySelector('#post-bg');
+if (postBg && typeof lightGallery === 'function' && typeof lgZoom !== 'undefined' && typeof lgThumbnail !== 'undefined') lightGallery(postBg, {
+  plugins: [lgZoom,lgThumbnail],
+  selector: '.item-img'})}</script><script>window.addEventListener("load",() => {reset()})</script><meta name="generator" content="Hexo 8.1.1"></head><body><main><header class="closed"><div class="navBtn"><i class="navBtnIcon"><span class="navBtnIconBar"></span><span class="navBtnIconBar"></span><span class="navBtnIconBar"></span></i></div><nav><div class="navItem" id="search-header"><span class="navItemTitle"><input autocomplete="off" autocorrect="off" autocapitalize="none" placeholder="Search" spellcheck="false" maxlength="50" type="text" id="search-input"></span></div><div class="navItem" id="search-holder"></div><div class="search-popup" tabindex="0"><div id="search-result"></div></div><ol class="navContent"><li class="navItem"><a class="navBlock" href="/"><span class="navItemTitle">Home</span></a></li><li class="navItem" matchdata="categories,tags"><a class="navBlock" href="/archives/"><span class="navItemTitle">Archives</span></a></li></ol></nav></header><article><div id="post-bg"><div id="post-title"><h1>2026 년 하반기, 보안에서 무슨 일이 일어나고 있나요?</h1><div id="post-info"><span>First Post: <div class="control"><time datetime="2026-11-30T10:15:22.000Z" id="date"> 2026-11-30</time></div></span><br><span>Last Update: <div class="control"><time datetime="2026-12-08T03:04:03.065Z" id="updated"> 2026-12-08</time></div></span><br><span id="vercount_container_page_pv">Page View: <span class="control" id="vercount_value_page_pv">loading...</span></span></div></div><hr><div id="post-content"><p>제 전문분야는 아니지만<br>최근에 관련 강의자료（불쏘시개）를 만들 일이 있었고?<br>대체 뭐 때문에 다O와도 터지고 왜케 다들 호들갑인것인지<br>진짜 위험한 것은 맞는지<br>간단하게 알려드리고자 글을 써보겠습니다</p>
+<h1 id="0-최근-있었던-보안문제-네-건"><a href="#0-최근-있었던-보안문제-네-건" class="headerlink" title="0. 최근 있었던 보안문제 네 건"></a>0. 최근 있었던 보안문제 네 건</h1><p class='item-img' data-src='261130_fig1.png'><img src="261130_fig1.png" alt="fig1"></p>
+<p>한 달 조금 더 되는 동안 굵직한 사건 네 개가 터졌습니다.<br>사실 크고작은 문제들은 매일 터지고 있겠지만 대서특필 된 것만 네 건이라는 건 이전보다 확실히 많은 문제가 터지고 있단 거죠.<br>저 중 특히 심각한 게 <strong>PHP 와 Java</strong> 인데 이따 PHP 만 잠깐 봐봅시다.<br>26일 다나와는 진짜 뜬금없이 자료만들던 도중 터져서 신상품으로 끼워넣었답니다.</p>
+<h1 id="1-4-년전에는-그럼-안전했나요-사례-분석"><a href="#1-4-년전에는-그럼-안전했나요-사례-분석" class="headerlink" title="1. 4 년전에는 그럼 안전했나요? - 사례 분석"></a>1. 4 년전에는 그럼 안전했나요? - 사례 분석</h1><p>거의 4 년전, 그러니까 2022 년에 AI 가 나오기 전에는 문제가 전혀 없었을까요?<br>그럴 리가 있습니까 당장 2017 년만 봐도 인텔 CPU 전반에 중대한 보안 문제가 터졌던 적이 있었죠.<br>문제 자체가 발생하지 않은 적은 없다고 봐도 무방합니다. 그럼 왜 굳이 제가 2022 년을 보자 했을까요?<br>그 당시에 저희 연구실의 접속 시도 기록을 찍어놓은 스크린샷이 있었기 때문입니다.<br>정확히는 접속 시도 후 <strong>인증 실패</strong> 기록이죠.</p>
+<p class='item-img' data-src='261130_fig2.png'><img src="261130_fig2.png" alt="fig2"></p>
+<p>이건 저희 연구실의 ssh 라는 서비스에 접속을 시도했지만 비밀번호를 틀리게 쳐서 접속하지 못한 기록입니다.<br>ssh 에 접속하려면 <strong>아이디（유저 이름）, 목적지가 어디인지（ip）, 그리고 비밀번호 혹은 열쇠</strong> 가 필요합니다.<br>ip 는 0~255 까지의 숫자 네 개로 나타납니다 （예 : 36.110.231.90） 아파트 주소랑 비슷한 개념으로 보면 되겠습니다.<br>그걸 안 상태에서 위 사진을 설명하자면<br>맨 왼쪽 열이 <strong>아이디</strong>, 세 번째 열이 <strong>출발지가 어디인지</strong>를, 그 뒤쪽의 날짜와 시간이 <strong>접속한 시점</strong>을 나타냅니다.<br>시간 간격을 보면 하루에 몇 분 간격으로 접속을 시도하고 실패한 기록이라는 걸 알 수 있습니다.<br>이걸 사람이 일일이 쳐가면서 했을까요? 아니요 AI 가 없던 때에도 자동화 봇 같은 것은 존재했습니다.</p>
+<p class='item-img' data-src='261130_fig3.png'><img src="261130_fig3.png" alt="fig3"></p>
+<p>ssh 라는 서비스는 통상적으로 22번 포트를 씁니다.<br>간단히 얘기해서 위에서 말했던 <strong>목적지를 가리키는 게 ip</strong> 라면 <strong>포트는 목적지에 도착해서 어떤 문으로 들어갈 것이냐</strong> 하는 겁니다.<br>즉 어떤 ip 의 22번 문에 노크를 했을 때 그 안에 ssh 가 있다면 여기 ssh 있어요 라고 대답을 해 줄 겁니다.<br>22 년의 공격자는 그 대답이 들리면 ‘아 여기 ssh 있구만!’ 하고 여러 명의 공격자들을 데려와서 우다다다다다 아이디와 비밀번호를 대입합니다. （이를 무차별 대입법, Brute Force 라고 합니다.）<br>그 결과가 윗윗 사진에 있던 실패 기록으로 남은 거죠.</p>
+<p>이 과정에서</p>
+<ol>
+<li>목적지 스캔 （여러 ip 대역을 광역으로 스캔）</li>
+<li>포트 두들기기 （통상적으로 서비스에 쓰이는 포트를 노크）</li>
+<li>응답이 돌아오는지 확인</li>
+<li>응답이 돌아오면 그 서비스에 맞는 방식으로 공격 （엄청 많이）</li>
+</ol>
+<p>까지를 자동화해서 돌리는 거죠.<br>대부분은 저렇게 뚫지 못하지만 겁나 많은 대상에 겁나 많은 공격을 붓다 보면 <strong>한 놈만 걸려라!</strong> 할 수 있는 겁니다.</p>
+<p>AI 가 나오기 전엔 저런 자동화를 사람이 코드쳐서 했겠죠?<br>근데 AI 가 좋아진 요즘 세상엔 AI 써서 저런 코드도 딸깍 짤 수 있고…<br>게다가 공격 주체도 사람이 아니라 AI 시키면 클릭도 판단도 사람보다 빠르게 해서 더 다양하게 공격할 수 있겠지요…<br>근데 저런 공격은 이제 문제도 아니게 되었다는 게 더 큰 문제입니다.</p>
+<h1 id="2-지금은-그럼-왜-더-문제가-큰가요"><a href="#2-지금은-그럼-왜-더-문제가-큰가요" class="headerlink" title="2. 지금은 그럼 왜 더 문제가 큰가요?"></a>2. 지금은 그럼 왜 더 문제가 큰가요?</h1><p>2017 년에 발견되어 2018 년 초에 터졌던 인텔 CPU 문제를 들고와 보겠습니다.<br>당시 터졌던 두 가지 취약점은 각각 <strong>멜트다운（CVE-2017-5754）, 스펙터（CVE-2017-5715, CVE-2017-5753）</strong>라고 불립니다.<br>이 두 취약점은 앱이나 윈도우같은 소프트웨어적인 문제가 아니라 하드웨어의 <strong>구조적 결함</strong>에 가까운 물건이었고<br>발견 전까지도 그 사실을 인지하지 못한 채 계속 사용중이었던 부분이라<br>이 문제가 터졌을 때 그때까지 나온 대부분의 인텔 CPU 가 공격 대상에 들어갈 수 있었습니다.<br>심지어 2022 년의 저희 연구실 사례처럼 <strong>비밀번호가 필요하지도 않죠.</strong><br>뭉뚱그려 말하자면 컴퓨터에 <strong>접근할 수만 있으면 써먹을 수 있는 취약점</strong>입니다.</p>
+<p>Q : 이걸 어떻게 발견했을까요?<br>A : 보안 연구원이 자기가 만든 프로그램 제대로 돌아갈지 CPU 설명서 훑어보다가 어라…? 하고 발견했습니다.</p>
+<p>설명서가 뭐.. 기밀문서도 아니고요… 어느 날 갑자기 저 취약점이 뚝 떨어진 게 아니고요…<br>이미 있던 건데 발견을 겁나 늦게 한 겁니다.<br>보안 연구원이 프로그램 제대로 돌아갈까 설명서 훑어보다가 ‘엥 이런 구조라면 이런 취약점이 있겠는데?’ 하고요<br>그 설명서를 읽었던 사람이 보안 연구원쯤 되는 전문가가 아니었다면 저 때 발견 못 하고 나중에 드러났을 수도 있죠?</p>
+<p>자 이런 매뉴얼을 <strong>AI 한테 읽혀주면서</strong> 취약점을 찾아보라 하면 어떻게 될까요?</p>
+<h1 id="2-1-아무래도-X-됐다"><a href="#2-1-아무래도-X-됐다" class="headerlink" title="2-1. 아무래도 X 됐다"></a>2-1. 아무래도 X 됐다</h1><p>AI 의 성능이 좋아지고 접근 문턱이 낮아지면서<br>소위 ‘딸깍’ 으로 문서나 코드를 분석하는 게 엄청 용이해졌습니다.<br>의도치 않게 난독화（…）된 스파게티 코드도<br>결국 성능 좋은 AI 앞에선 몇 초만에 로직이 파악되죠.<br>AI 라면 인간에게 불가능한 속도로 코드를 병렬로 복사하고 실행해서 여러 공격루트를 시도하고 취약점을 찾아보는 게 가능합니다.<br>그렇게 보안 연구기업 캘리프（Calif）에서 GPT 를 이용해 <strong>PHP2Shell（CVE-2026-109618, CVE-2026-109619）</strong>취약점을 발견하였습니다.</p>
+<p class='item-img' data-src='261130_fig4.png'><img src="261130_fig4.png" alt="fig4"></p>
+<p>2026년 11월 30일 현재, 트래픽 상위 1000만 개 도메인을 표본으로 조사했을 때 서버 측 프로그래밍 언어를 확인할 수 있는 웹사이트 중 <strong>67.8%</strong> 가 PHP 를 백엔드로 돌리고 있습니다.<br>확인할 수 없는 사이트들은 집계되지 않았지만 이 정도면 유의미하게 많다고 할 수 있을 것입니다.</p>
+<p>간단히 말하면 이러한 사이트들 중 <strong>이번 취약점에 대해 보안 패치가 적용되지 않은 구버전 PHP</strong> 를 사용하고 있다면<br>제가 앞서 소개했던 ssh 때와는 다르게 <strong>비밀번호 입력이나 기타 인증 없이도 원격으로 악성코드를 실행할 수 있다</strong>는 뜻이 됩니다.</p>
+<p class='item-img' data-src='261130_fig5.png'><img src="261130_fig5.png" alt="fig5"></p>
+<p>별도 인증 없이 대상에 접근할 수 있다면 공격이 가능하다는 점에서 방금 얘기했던 CPU 취약점과도 공통점이 있는데요,<br>기기 내부에 접근해야하는 CPU와 달리 PHP 쪽은 웹 상에 <strong>공개되어있는 것만으로도 불특정 다수의 타깃이 되므로</strong><br>어떤 면에선 더 치명적이라고 볼 수도 있겠습니다.</p>
+<p class='item-img' data-src='261130_fig6.png'><img src="261130_fig6.png" alt="fig6"></p>
+<p>이런 취약점의 경우 또 문제가 <strong>보완하는 데까지 시간이 걸린다</strong>는 점입니다.<br>예를 들어 짧은 비밀번호는 긴 비밀번호로 우리가 바로 바꾸면 되지만<br>PHP 취약점은 개발 측에서 보안패치를 내놓기 전까진 취약점 자체를 근본적으로 해결하기 어렵다는 게 문제가 됩니다.</p>
+<p>그래서 이러한 보안 취약점은 보통 공개하기 전에 해당 취약점에 연관된 개발자들에게만 먼저 알려 패치를 만든 뒤 공표하게 되고<br>공표할 때에는 어떤 하드웨어, 소프트웨어 버전에서 어떠한 문제가 터지는지를 명확히 식별하고 관리하기 위해 공통 취약점 및 노출, <strong>CVE（Common Vulnerabilities and Exposures）</strong> 코드를 붙여 기록하게 됩니다.</p>
+<p>간단히 CVE 공표 과정을 요약해보자면</p>
+<p><strong>1. 취약점 발견</strong><br><strong>2. 개발 측에 고지 및 개발 측의 대응방안 강구</strong><br><strong>3. 패치 배포 및 CVE 공표</strong><br><strong>4. 사용자들이 패치 적용</strong></p>
+<p>정도가 될 텐데<br>PHP 취약점의 경우 2 와 3 사이에 어떤 사람이 이 취약점을 재현하는 영상과 코드를 올려버려서 문제가 더 컸답니다.<br>엠바고를 깨버린 거죠.</p>
+<h1 id="2-2-엥-근데-그-정도는-AI-이전에도-있을-수-있는-일-아니냐"><a href="#2-2-엥-근데-그-정도는-AI-이전에도-있을-수-있는-일-아니냐" class="headerlink" title="2-2. 엥 근데 그 정도는 AI 이전에도 있을 수 있는 일 아니냐?"></a>2-2. 엥 근데 그 정도는 AI 이전에도 있을 수 있는 일 아니냐?</h1><p>2-1 까지만 보면 결국 AI 로 취약점 찾은 건 찾은 건데 그 유출은 사람이 해버린거니 인재아니냐 할 수도 있습니다.<br>물론 저 상황은 인재가 겹쳤다 보는 게 맞겠습니다만, 문제는 <strong>엠바고가 지켜져도</strong> 앞서 말한 단계들이 AI 때문에 망가지고 있다는 겁니다.</p>
+<p class='item-img' data-src='261130_fig7.png'><img src="261130_fig7.png" alt="fig7"></p>
+<p>이건 년도별/분기별 CVE 공개 건수입니다. <strong>누적 건수가 아닙니다.</strong><br>2026 년 한 해 공개된 취약점의 건수만 아직 4 분기가 집계되지 않았는데도 <strong>작년 한 해 대비 벌써 1.5배</strong>가 증가했고</p>
+<p class='item-img' data-src='261130_fig8.png'><img src="261130_fig8.png" alt="fig8"></p>
+<p>2026년 <strong>10월 한 달에만 17,003건</strong>이 공개되었는데, 이는 <strong>2023년 반년 동안 쌓이던 취약점</strong>과 맞먹는 물량이죠.  </p>
+<p>인텔 CPU 때를 보면 보안 전문가가 매뉴얼 읽어야지 나오던 수준의 취약점들을<br>이젠 AI 가 후루룩 훑으면서 밤낮없이 찍어내는 수준이 되었습니다<br>나쁜 쪽으로 마음먹은 사람들이 AI 로 먼저 찾아내버리면 개발 측에 고지도 안 하고 바로 공격에 써먹겠죠.<br>저 모든 취약점들이 PHP 급으로 심각한 취약점은 아니지만<br>취약점들 사이에서 반드시 대응해야하는 취약점을 찾아내는 데에 드는 비용이 많이 부담스러워졌습니다.</p>
+<p>게다가 CVE 공표 과정이 정상적으로 돌아간다 쳐도<br>3, 4 단계 사이 그러니까 CVE 공표 - 패치 적용 사이의 시간동안 공격받기가 더 쉬워졌습니다.<br>“패치 나오면（3단계） 바로 깔면（4단계） 되는 거 아님?” 싶겠지만,<br>실제 서비스 중인 서버는 업데이트 한 번 잘못했다가 사이트가 뻗어버릴 수도 있어서<br>테스트도 해야 하고 점검 시간도 잡아야 합니다.<br>며칠, 길게는 몇 주가 걸리는 게 현실이죠.</p>
+<p>AI 이전에는 이 시간이 어느 정도 유효했습니다.<br>패치와 CVE가 공개돼도 공격자 입장에서 분석해서 공격 코드를 짜는 데 며칠씩 걸리거든요.<br>그사이에 관리자들이 패치를 적용할 틈이 있었습니다.<br>그런데 지금은 어떨까요?<br>패치 파일과 CVE가 뜨자마자 공격자가 AI한테 던지기만 하면<br>AI가 몇 분, 몇 시간 만에 수정된 코드를 역분석해서 공격 코드를 ‘딸깍’ 만들어냅니다.<br>그리고 그 코드를 아까 1장에서 봤던 자동화 봇에 그대로 태워 전 세계 인터넷에 뿌려버리는 거죠.</p>
+<p>즉 예전에는 취약점도 가끔 나오고 패치할 시간도 제법 있었는데<br>이젠 CVE 는 역대급으로 쏟아지는데다가 패치할 틈도 엄청 짧아지면서<br>패치를 하기도 전에 공격이 먼저 쏟아지는 구조가 되어버린 겁니다.<br>요즘같이 굵직한 보안 사고가 연달아 터지는 건 이런 배경이 영향을 줬다 볼 수 있죠.</p>
+<h1 id="2-3-번외-알파인-리눅스-취약점-（CVE-2026-123158"><a href="#2-3-번외-알파인-리눅스-취약점-（CVE-2026-123158" class="headerlink" title="2-3. 번외 : 알파인 리눅스 취약점 （CVE-2026-123158)"></a>2-3. 번외 : 알파인 리눅스 취약점 （CVE-2026-123158)</h1><p>끝내기 전에, 사건 하나만 더 보고 갑시다.<br>아까 1장에서 했던 SSH 얘기와 연관된 보안 취약점이 하나 있었답니다.</p>
+<p class='item-img' data-src='261130_fig9.png'><img src="261130_fig9.png" alt="fig9"></p>
+<p>바로 알파인 리눅스라고 불리는 녀석에게서 나온 취약점인데요<br>알파인 리눅스는 엄청 가볍고 빨라서 요즘 클라우드 서버나 도커（Docker） 환경에 바닥재처럼 깔려 있는 운영체제입니다.<br>1장에서 SSH는 비밀번호나 열쇠（키）로 들어간다고 했죠?<br>보안에 신경 쓰는 관리자들은 해커가 비밀번호를 못 찍어 맞추게 아예 <strong>“비밀번호 로그인은 막고 열쇠로만 접속하게”</strong> 설정해 둡니다.<br>그럼 시스템은 비밀번호 장부에 ‘비밀번호 없음’이라는 뜻으로 <strong>별표（*）</strong>를 적어두죠.<br>그런데 알파인 리눅스 특유의 경량 부품（musl）과 SSH 프로그램이 맞물리면서 기막힌 버그가 터졌습니다.</p>
+<p class='item-img' data-src='261130_fig10.png'><img src="261130_fig10.png" alt="fig10"></p>
+<p>공격자가 비밀번호 칸에 257글자가 넘는 무식하게 긴 문자열을 아무거나 집어넣으면,<br>암호를 검사하는 부품（musl）이 “야, 이거 너무 길어서 에러 났어!”라는 신호로 <strong>별표（*）</strong>를 뱉어냅니다.<br>그러자 SSH가 장부에 적힌 <em>（비밀번호 없음）랑 에러로 튀어나온 **</em>를 비교해 보더니,<br>“어? <strong>둘 다 별표네?</strong> 비밀번호 맞네, 문 열어용!” 하고 문을 활짝 열어버린 겁니다.<br>그래서 별명도 별표（<em>）를 따서 </em>sshole입니다…<br>물론 특정 조건이 여러 개 겹쳐야 터지는 취약점이라 전 세계 SSH가 다 뚫린 건 아닙니다만,<br>하필 알파인의 공식 클라우드 이미지 기본 설정이 저 함정에 딱 걸려 있었습니다.<br><strong>“비밀번호 길게 쓰거나 아예 열쇠로 잠가라”는 보안 상식조차 구멍이 뚫리는 시대</strong>가 바로 여러분들이 살아가는 시대입니다.</p>
+<h1 id="3-그래서-진짜-위험한-거-맞아요"><a href="#3-그래서-진짜-위험한-거-맞아요" class="headerlink" title="3. 그래서 진짜 위험한 거 맞아요?"></a>3. 그래서 진짜 위험한 거 맞아요?</h1><p>넹 판이 바뀌었습니다.<br>AI 가 취약점을 찾아 공격 코드를 찍어내는 속도는 엄청나게 빨라졌는데,<br>현실의 서버가 패치를 테스트하고 적용하는 속도는 여전히 사람 손 속도에 제한되어 있는 거죠.<br>공격 유형도 그냥 <strong>비밀번호 때려맞추기가 아니라 노출된 부분의 취약점을 통해</strong><br><strong>비밀번호나 인증을 우회하고 들어갈 수 있는 방향</strong>으로 발전할 테구요.</p>
+<p>대형 사이트라고 안전지대가 아니게 되었습니다. 그래도 대비는 할 수 있겠죠<br>내가 쓰는 사이트의 보안은 뭐… 어쩌겠습니까 그건 어쩔 수 없는데<br>한 군데 털렸을 때 연쇄적으로 피해가 가중되는 상황은 막아야 하니까 <strong>비밀번호는 가능하면 사이트마다 다르게</strong> 하시는 게 좋고<br>이거 기억은 저도 못하니까 왠만하면 <strong>비밀번호 관리자</strong> 쓰시는 걸 추천드립니다… 만 비밀번호 관리자 보안도 믿을 수 있을까!? 싶죠<br>사실 저도 그래요（…）<br><strong>2단계 인증</strong>은 가능하면 꼭 하시고요.<br>대형 <strong>유출 사고 후 날라오는 문자나 메일 링크는 의심</strong>하세요.<br>아 집에서 NAS 쓰시는 분들은 가능하면 외부로 포트 노출하지 마시고 VPN 터널같은 걸로 연결할 수 있다면 꼭 그렇게 하세요.<br>정 포트를 노출해야한다면 포트노킹 같은 걸 쓰시면 되겠지만 뭐.. 그보다 좋은 수단 많기도 하니 그런 건 찾아보시고요.<br>이젠 외부에 노출되어 있는 것 만으로도 위험한 시대가 되었답니다.</p>
+<p>보안 관련 전문직은 아닙니다만, 요즘 왜케 보안으로 난리인가? 하는 물음에 감이 좀 잡히신다면 좋겠습니다.<br>감사합니다.</p>
+<div id="paginator"></div></div><div id="post-footer"><div id="pages" style="justify-content: flex-end"><div class="footer-link" style="width: 50%;right:1px;border-left:1px solid var(--theme-border-soft)"><a href="/2025/06/03/GENIE%20install%20instruction/">Ubutnu 24.04 에 GENIE 설치하기 (24 년 09 월 기준) Prev →</a></div></div></div><div id="comments"><div id="waline"></div></div></div><div class="bottom-btn"><div><a class="i-top" id="to-top" onClick="scrolls.scrolltop();" title="To Top" style="opacity: 0; display: none;">∧ </a><a class="i-index" id="to-index" onClick="tocControl.change()" title="To Catalog"><span class="tocBtnIconBar"></span><span class="tocBtnIconBar"></span><span class="tocBtnIconBar"></span></a><a class="i-color" id="color-mode" onClick="colorMode.change()" title="Change Theme"></a></div></div></article><aside><div id="about"><a href="/" id="logo"><img src="https://ak.hypergryph.com/assets/index/images/ak/pc/faction/4.png" alt="Logo" style="margin:0;border-radius:0;"></a><h1 id="Dr"><a>laplacian</a></h1><div id="description"><p>RHINE-LAB-PARTICLE-PHYSICS-DEPARTMENT </p></div></div><div id="aside-block"><div id="toc-div"><h1>Catalog</h1><ol class="toc"><li class="toc-item toc-level-1"><a class="toc-link" href="#0-%EC%B5%9C%EA%B7%BC-%EC%9E%88%EC%97%88%EB%8D%98-%EB%B3%B4%EC%95%88%EB%AC%B8%EC%A0%9C-%EB%84%A4-%EA%B1%B4"><span class="toc-number">1.</span> <span class="toc-text">0. 최근 있었던 보안문제 네 건</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#1-4-%EB%85%84%EC%A0%84%EC%97%90%EB%8A%94-%EA%B7%B8%EB%9F%BC-%EC%95%88%EC%A0%84%ED%96%88%EB%82%98%EC%9A%94-%EC%82%AC%EB%A1%80-%EB%B6%84%EC%84%9D"><span class="toc-number">2.</span> <span class="toc-text">1. 4 년전에는 그럼 안전했나요? - 사례 분석</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2-%EC%A7%80%EA%B8%88%EC%9D%80-%EA%B7%B8%EB%9F%BC-%EC%99%9C-%EB%8D%94-%EB%AC%B8%EC%A0%9C%EA%B0%80-%ED%81%B0%EA%B0%80%EC%9A%94"><span class="toc-number">3.</span> <span class="toc-text">2. 지금은 그럼 왜 더 문제가 큰가요?</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2-1-%EC%95%84%EB%AC%B4%EB%9E%98%EB%8F%84-X-%EB%90%90%EB%8B%A4"><span class="toc-number">4.</span> <span class="toc-text">2-1. 아무래도 X 됐다</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2-2-%EC%97%A5-%EA%B7%BC%EB%8D%B0-%EA%B7%B8-%EC%A0%95%EB%8F%84%EB%8A%94-AI-%EC%9D%B4%EC%A0%84%EC%97%90%EB%8F%84-%EC%9E%88%EC%9D%84-%EC%88%98-%EC%9E%88%EB%8A%94-%EC%9D%BC-%EC%95%84%EB%8B%88%EB%83%90"><span class="toc-number">5.</span> <span class="toc-text">2-2. 엥 근데 그 정도는 AI 이전에도 있을 수 있는 일 아니냐?</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#2-3-%EB%B2%88%EC%99%B8-%EC%95%8C%ED%8C%8C%EC%9D%B8-%EB%A6%AC%EB%88%85%EC%8A%A4-%EC%B7%A8%EC%95%BD%EC%A0%90-%EF%BC%88CVE-2026-123158"><span class="toc-number">6.</span> <span class="toc-text">2-3. 번외 : 알파인 리눅스 취약점 （CVE-2026-123158)</span></a></li><li class="toc-item toc-level-1"><a class="toc-link" href="#3-%EA%B7%B8%EB%9E%98%EC%84%9C-%EC%A7%84%EC%A7%9C-%EC%9C%84%ED%97%98%ED%95%9C-%EA%B1%B0-%EB%A7%9E%EC%95%84%EC%9A%94"><span class="toc-number">7.</span> <span class="toc-text">3. 그래서 진짜 위험한 거 맞아요?</span></a></li></ol></div></div><footer><nobr>Published with <a target="_blank" rel="noopener" href="http://hexo.io">Hexo</a></nobr><wbr><nobr> Theme <a target="_blank" rel="noopener" href="https://github.com/Yue-plus/hexo-theme-arknights">Arknights</a></nobr><wbr><nobr> by <a target="_blank" rel="noopener" href="https://github.com/Yue-plus">Yue_plus</a></nobr></footer></aside></main><canvas id="canvas-dust"></canvas></body></html>
